@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Star Anise</title>
+<meta name="description" content="Star Anise is a food blog theme for WordPress. Easy recipes, big photos, and a clean modern look.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-about">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Announcement bar (optional, switch on or off) -->
+<div class="announce">
+  <p>New here? Start with the <a href="recipes.html">12 dinners that taste like a holiday</a></p>
+</div>
+
+<!-- Top navigation -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__left">
+      <button class="icon-btn nav__burger" id="menuOpen" aria-label="Open menu" aria-controls="menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <button class="icon-btn" id="searchOpen" aria-label="Search recipes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+      </button>
+    </div>
+
+    <a class="nav__mini-logo" href="/" aria-label="Star Anise home">Star Anise</a>
+
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <button class="icon-btn menu__close" id="menuClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li class="has-sub">
+          <a href="recipes.html">Recipes <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></a>
+          <ul class="sub">
+            <li><a href="recipes.html?cat=breakfast">Noodles</a></li>
+            <li><a href="recipes.html?cat=mains">Curries and Stews</a></li>
+            <li><a href="recipes.html?cat=baking">Spice Basics</a></li>
+            <li><a href="recipes.html">Recipe index</a></li>
+          </ul>
+        </li>
+        <li><a href="recipes.html?cat=lunch">Street Food</a></li>
+        <li><a href="recipes.html?cat=desserts">Sweet Things</a></li>
+        <li><a href="recipes.html?cat=drinks">Rice Dishes</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li class="menu__only-mobile"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__right">
+      <a class="icon-btn" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 20.5 12.2 11M9.3 13.2c-1-2.7.6-5.2 3.2-5.2 2.3 0 3.7 1.8 3.2 4-.5 2.2-2.3 3.3-3.9 2.3"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="3.5"/><path d="m10.5 9.5 4 2.5-4 2.5z" fill="currentColor"/></svg></a>
+      <a class="icon-btn nav__mail" href="#newsletter" aria-label="Newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<!-- Search overlay -->
+<div class="search" id="search" hidden>
+  <form class="search__box" role="search" action="recipes.html" method="get">
+    <label class="eyebrow" for="searchInput">What are you hungry for?</label>
+    <div class="search__row">
+      <input id="searchInput" name="q" type="search" placeholder="pancakes, pasta, something sweet" autocomplete="off">
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <ul class="search__tags">
+      <li><a href="recipes.html?time=30">30 minute dinners</a></li>
+      <li><a href="recipes.html?cat=breakfast">breakfast</a></li>
+      <li><a href="recipes.html?cat=baking">baking</a></li>
+      <li><a href="recipes.html?cat=drinks">drinks</a></li>
+      <li><a href="recipes.html?cat=desserts">something sweet</a></li>
+    </ul>
+  </form>
+</div>
+
+<!-- Logo band -->
+<div class="brand brand--small">
+<div class="brand__inner">
+  <a class="brand__logo" href="/">Star Anise</a>
+  <p class="brand__tag">cooking from around the world, at home</p>
+  <span class="sticker" aria-hidden="true"><span>32<small>countries</small></span></span>
+</div>
+</div>
+
+<main id="main">
+
+  <section class="split split--hero container">
+    <div class="split__img">
+      <img src="https://images.unsplash.com/photo-1681889870636-3f58e5288e03?auto=format&fit=crop&w=1000&h=1200&q=75" alt="Stir frying in a hot wok" width="1000" height="1200">
+    </div>
+    <div class="split__text">
+      <p class="script">hello, I'm Mia</p>
+      <h1>I write recipes for people who are tired by six o'clock.</h1>
+      <p>Star Anise started as a notebook on my fridge. I wrote down the dinners that worked and crossed out the ones that did not. Friends started asking for the notebook, so I put it online.</p>
+      <p>Today it is a small corner of the internet with more than a hundred recipes, all tested in a normal kitchen with a normal oven that runs a little hot.</p>
+      <a class="btn" href="recipes.html">Browse the recipes</a>
+    </div>
+  </section>
+
+  <section class="container">
+    <ul class="stats">
+      <li><b>128</b><span>recipes from 32 countries</span></li>
+      <li><b>3x</b><span>every recipe is tested</span></li>
+      <li><b>12k</b><span>Sunday newsletter readers</span></li>
+    </ul>
+  </section>
+
+  <section class="container pillars-wrap" aria-labelledby="pillarsTitle">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">What you will find here</p>
+        <h2 class="title" id="pillarsTitle">Three promises I <em>keep</em></h2>
+      </div>
+    </div>
+    <ol class="pillars">
+      <li>
+        <h3>Made for your kitchen</h3>
+        <p>Supermarket shopping, with an easy swap for anything that is hard to find.</p>
+      </li>
+      <li>
+        <h3>Stamped for you</h3>
+        <p>Every recipe says where it comes from, right on the photo.</p>
+      </li>
+      <li>
+        <h3>Tested three times</h3>
+        <p>Once by me, once on a busy weeknight, and once by a friend who grew up eating it.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="band">
+    <div class="split split--flip container">
+      <div class="split__img">
+        <img src="https://images.unsplash.com/photo-1629212093570-ff59255e89e0?auto=format&fit=crop&w=1000&h=1100&q=75" alt="A market stall full of spices" width="1000" height="1100" loading="lazy">
+      </div>
+      <div class="split__text">
+        <p class="eyebrow">The kitchen</p>
+        <h2 class="title">Small, a bit messy, and <em>always in use</em></h2>
+        <p>I cook on four burners and one oven shelf. There is no studio and no team. The photos are taken by the window before the food goes cold, and then we eat it.</p>
+        <p>That matters, because it means every recipe has been made the way you will make it. On a weeknight, with one eye on the clock.</p>
+        <a class="link" href="contact.html">Work with me <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container press" aria-label="Featured in">
+    <p class="eyebrow center">As seen in</p>
+    <ul>
+      <li>The Sunday Table</li>
+      <li>Good Morning Kitchen</li>
+      <li>Home &amp; Harvest</li>
+      <li>Weeknight Weekly</li>
+    </ul>
+  </section>
+
+  <section class="container related" aria-labelledby="startTitle">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">New here?</p>
+        <h2 class="title" id="startTitle">Start with <em>these three</em></h2>
+      </div>
+      <a class="link" href="recipes.html">See all recipes <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="grid">
+      <article class="card" data-cat="mains" data-time="25">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=800&h=1000&q=75" alt="A bowl of beef pho with spring onions" width="800" height="1000" loading="lazy"><span class="card__time">25 min</span><span class="labels"><span>Vietnam</span></span></a>
+  <p class="card__cat">Noodles</p>
+  <h3><a href="recipe.html">Beef Pho in Under an Hour</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(167)</span></p>
+</article>
+<article class="card" data-cat="baking" data-time="25">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1617806501441-2a4a45c5316c?auto=format&fit=crop&w=800&h=1000&q=75" alt="A square of pistachio baklava on a white plate" width="800" height="1000" loading="lazy"><span class="card__time">25 min</span><span class="labels"><span>Türkiye</span></span></a>
+  <p class="card__cat">Sweet Things</p>
+  <h3><a href="recipe.html">Pistachio Baklava</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 5.0 out of 5">★★★★★</span> 5.0 <span class="muted">(302)</span></p>
+</article>
+<article class="card" data-cat="lunch" data-time="15">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1773817728546-f1a6c392d0f0?auto=format&fit=crop&w=800&h=1000&q=75" alt="A bowl of spicy ramen with soft boiled eggs" width="800" height="1000" loading="lazy"><span class="card__time">15 min</span><span class="labels"><span>Japan</span></span></a>
+  <p class="card__cat">Noodles</p>
+  <h3><a href="recipe.html">Spicy Miso Ramen</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span> 4.8 <span class="muted">(96)</span></p>
+</article>
+    </div>
+  </section>
+
+    <!-- Newsletter -->
+  <section class="news news--ink" id="newsletter" aria-labelledby="newsTitle">
+    <div class="container news__inner">
+      <p class="kicker">A postcard every Sunday</p>
+      <h2 class="title" id="newsTitle">One new country a week. <em>That's it.</em></h2>
+      <p>Join 12,000 home cooks. Every Sunday you get one tested recipe, the story behind it and the shopping list.</p>
+      <form class="news__form" action="#" data-thanks="You're in. Your first postcard arrives on Sunday.">
+        <label class="sr-only" for="email">Your email</label>
+        <input id="email" type="email" placeholder="your email" required>
+        <button class="btn" type="submit">Send me postcards</button>
+      </form>
+      <small>No spam. Unsubscribe any time.</small>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__inner">
+    <div class="foot__brand">
+      <a class="foot__logo" href="/">Star Anise</a>
+      <p>Recipes from kitchens around the world, made easy for yours. Tested at home with supermarket shopping and a well-stocked spice drawer.</p>
+    </div>
+    <nav aria-label="Recipes">
+      <h2 class="eyebrow">Recipes</h2>
+      <ul><li><a href="recipes.html?cat=mains">Curries and Stews</a></li><li><a href="recipes.html?cat=lunch">Street Food</a></li><li><a href="recipes.html?cat=desserts">Sweet Things</a></li><li><a href="recipes.html?cat=drinks">Rice Dishes</a></li></ul>
+    </nav>
+    <nav aria-label="About">
+      <h2 class="eyebrow">About</h2>
+      <ul><li><a href="about.html">My story</a></li><li><a href="contact.html">Work with me</a></li><li><a href="contact.html">Contact</a></li><li><a href="shop.html">Shop</a></li></ul>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="eyebrow">Follow</h2>
+      <ul><li><a href="#">Instagram</a></li><li><a href="#">Pinterest</a></li><li><a href="#">YouTube</a></li><li><a href="#newsletter">Newsletter</a></li></ul>
+    </nav>
+  </div>
+  <div class="container foot__base">
+    <p>© 2026 Star Anise. All rights reserved.</p>
+    <p><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

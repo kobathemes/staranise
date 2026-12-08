@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weeknight Pad Thai · Star Anise</title>
+<meta name="description" content="Star Anise is a food blog theme for WordPress. Easy recipes, big photos, and a clean modern look.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-recipe">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Announcement bar (optional, switch on or off) -->
+<div class="announce">
+  <p>New here? Start with the <a href="recipes.html">12 dinners that taste like a holiday</a></p>
+</div>
+
+<!-- Top navigation -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__left">
+      <button class="icon-btn nav__burger" id="menuOpen" aria-label="Open menu" aria-controls="menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <button class="icon-btn" id="searchOpen" aria-label="Search recipes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+      </button>
+    </div>
+
+    <a class="nav__mini-logo" href="/" aria-label="Star Anise home">Star Anise</a>
+
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <button class="icon-btn menu__close" id="menuClose" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="has-sub">
+          <a href="recipes.html" aria-current="page">Recipes <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg></a>
+          <ul class="sub">
+            <li><a href="recipes.html?cat=breakfast">Noodles</a></li>
+            <li><a href="recipes.html?cat=mains">Curries and Stews</a></li>
+            <li><a href="recipes.html?cat=baking">Spice Basics</a></li>
+            <li><a href="recipes.html">Recipe index</a></li>
+          </ul>
+        </li>
+        <li><a href="recipes.html?cat=lunch">Street Food</a></li>
+        <li><a href="recipes.html?cat=desserts">Sweet Things</a></li>
+        <li><a href="recipes.html?cat=drinks">Rice Dishes</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li class="menu__only-mobile"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__right">
+      <a class="icon-btn" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 20.5 12.2 11M9.3 13.2c-1-2.7.6-5.2 3.2-5.2 2.3 0 3.7 1.8 3.2 4-.5 2.2-2.3 3.3-3.9 2.3"/></svg></a>
+      <a class="icon-btn" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="3.5"/><path d="m10.5 9.5 4 2.5-4 2.5z" fill="currentColor"/></svg></a>
+      <a class="icon-btn nav__mail" href="#newsletter" aria-label="Newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<!-- Search overlay -->
+<div class="search" id="search" hidden>
+  <form class="search__box" role="search" action="recipes.html" method="get">
+    <label class="eyebrow" for="searchInput">What are you hungry for?</label>
+    <div class="search__row">
+      <input id="searchInput" name="q" type="search" placeholder="pancakes, pasta, something sweet" autocomplete="off">
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </div>
+    <ul class="search__tags">
+      <li><a href="recipes.html?time=30">30 minute dinners</a></li>
+      <li><a href="recipes.html?cat=breakfast">breakfast</a></li>
+      <li><a href="recipes.html?cat=baking">baking</a></li>
+      <li><a href="recipes.html?cat=drinks">drinks</a></li>
+      <li><a href="recipes.html?cat=desserts">something sweet</a></li>
+    </ul>
+  </form>
+</div>
+
+<!-- Logo band -->
+<div class="brand brand--small">
+<div class="brand__inner">
+  <a class="brand__logo" href="/">Star Anise</a>
+  <p class="brand__tag">cooking from around the world, at home</p>
+  <span class="sticker" aria-hidden="true"><span>32<small>countries</small></span></span>
+</div>
+</div>
+
+<main id="main">
+
+  <article class="post">
+    <header class="post-head container">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span><a href="recipes.html">Recipes</a><span aria-hidden="true">/</span><a href="recipes.html">Noodles</a>
+      </nav>
+      <h1>Weeknight Pad <em>Thai</em></h1>
+      <p class="lede">Sweet, sour, salty and a little bit smoky. The street food classic, made in one pan with things from a normal supermarket.</p>
+
+      <ul class="facts">
+        <li><span>Prep</span><b>10 min</b></li>
+        <li><span>Cook</span><b>15 min</b></li>
+        <li><span>Serves</span><b>2</b></li>
+        <li><span>Rating</span><b><i class="stars" aria-hidden="true">★★★★★</i> 4.9 <a class="muted" href="#comments">(128)</a></b></li>
+      </ul>
+
+      <div class="post-actions">
+        <a class="btn" href="#recipe">Jump to recipe</a>
+        <button class="btn btn--ghost" type="button" data-print>Print</button>
+        <button class="btn btn--ghost" type="button" data-save aria-pressed="false">Save</button>
+      </div>
+
+      <p class="byline"><img src="https://images.unsplash.com/photo-1780375578701-80a4b979c323?auto=format&fit=crop&w=96&h=96&q=75" alt="" width="96" height="96"> by <a href="about.html">Mia</a> <span aria-hidden="true">·</span> updated 12 November 2026</p>
+    </header>
+
+    <figure class="post-hero container">
+      <img src="https://images.unsplash.com/photo-1655091273851-7bdc2e578a88?auto=format&fit=crop&w=1600&h=960&q=75" alt="A plate of pad thai with prawns, peanuts and lime" width="1600" height="960">
+    </figure>
+
+    <div class="prose">
+      <p class="dropcap">This is the pad thai I make when we cannot decide what to eat. It is sweet, sour and salty all at once, with crunchy peanuts and a squeeze of lime, and it is on the table in twenty five minutes.</p>
+      <p>It is the recipe I send to friends who think Thai food is too hard to cook at home. They always ask for it again.</p>
+
+      <h2>Why you will love it</h2>
+      <ul>
+        <li><b>It is quick.</b> Twenty five minutes, and most of that is soaking the noodles.</li>
+        <li><b>It is all from the supermarket.</b> Fish sauce, rice noodles and tamarind are in most big shops.</li>
+        <li><b>It is flexible.</b> Prawns, chicken or tofu all work.</li>
+      </ul>
+
+      <div class="duo">
+        <figure><img src="https://images.unsplash.com/photo-1642255486519-3494d1ffd5ee?auto=format&fit=crop&w=900&h=1100&q=75" alt="Whole star anise on a white table" width="900" height="1100" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1655091273851-7bdc2e578a88?auto=format&fit=crop&w=900&h=1100&q=75" alt="A plate of pad thai with prawns, peanuts and lime" width="900" height="1100" loading="lazy"></figure>
+      </div>
+
+      <h2>A few notes before you start</h2>
+      <p>Soak the noodles in warm water, not boiling. They finish cooking in the pan, and soaked too long they turn soft.</p>
+      <p>Get everything chopped and next to the stove before you start. Once the pan is hot, it all happens fast.</p>
+
+      <aside class="tip">
+        <p class="kicker">Make it ahead</p>
+        <p>Mix the sauce on Sunday and keep it in a jar. It lasts a week in the fridge.</p>
+      </aside>
+
+      <h2>Serving and storing</h2>
+      <p>Pad thai is best straight from the pan. Leftovers keep for a day in the fridge and warm up with a splash of water.</p>
+    </div>
+
+    <!-- Recipe card. In WordPress this is the WP Recipe Maker card, styled to match. -->
+    <section class="rc" id="recipe" aria-labelledby="rcTitle">
+      <header class="rc__head">
+        <img src="https://images.unsplash.com/photo-1655091273851-7bdc2e578a88?auto=format&fit=crop&w=400&h=400&q=75" alt="" width="400" height="400" loading="lazy">
+        <div>
+          <p class="eyebrow">Noodles</p>
+          <h2 id="rcTitle">Weeknight Pad Thai</h2>
+          <p>Rice noodles tossed with prawns, egg and a sweet, sour and salty sauce, finished with peanuts and lime.</p>
+          <p class="rc__rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.9 from 128 ratings</p>
+        </div>
+      </header>
+
+      <ul class="rc__times">
+        <li><span>Prep</span><b>10 min</b></li>
+        <li><span>Cook</span><b>15 min</b></li>
+        <li><span>Total</span><b>25 min</b></li>
+        <li><span>Makes</span><b><span data-yield data-base="2">2</span> plates</b></li>
+      </ul>
+
+      <div class="rc__tools">
+        <div class="rc__scale" role="group" aria-label="Scale the recipe">
+          <span class="eyebrow">Scale</span>
+          <button type="button" data-scale="0.5">½x</button>
+          <button type="button" data-scale="1" class="is-active">1x</button>
+          <button type="button" data-scale="2">2x</button>
+          <button type="button" data-scale="3">3x</button>
+        </div>
+        <button class="link" type="button" data-print>Print recipe</button>
+      </div>
+
+      <div class="rc__cols">
+        <div class="rc__ing">
+          <h3>Ingredients</h3>
+          <ul>
+            <li><label><input type="checkbox"><span><b data-qty="150">150</b> g flat rice noodles</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="2">2</b> tbsp tamarind paste</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="2">2</b> tbsp fish sauce</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="1">1</b> tbsp brown sugar</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="2">2</b> tbsp oil</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="200">200</b> g prawns, peeled</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="2">2</b> eggs</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="1">1</b> handful bean sprouts</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="3">3</b> spring onions, sliced</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="2">2</b> tbsp roasted peanuts, chopped</span></label></li>
+            <li><label><input type="checkbox"><span><b data-qty="1">1</b> lime, cut into wedges</span></label></li>
+          </ul>
+        </div>
+
+        <div class="rc__steps">
+          <h3>Method</h3>
+          <ol>
+            <li><p><b>Soak the noodles.</b> Cover the noodles with warm water for 15 minutes, then drain.</p></li>
+            <li><p><b>Mix the sauce.</b> Stir the tamarind, fish sauce and sugar together in a small bowl.</p></li>
+            <li><p><b>Cook the prawns.</b> Heat the oil in a wok or big pan and fry the prawns for 2 minutes. Push them to the side.</p></li>
+            <li><p><b>Add the eggs.</b> Crack the eggs into the pan, scramble them, then add the noodles and the sauce. Toss for 2 minutes.</p></li>
+            <li><p><b>Finish.</b> Add the bean sprouts and spring onions, toss once more and serve with peanuts and lime.</p></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="rc__notes">
+        <h3>Notes</h3>
+        <p><b>Vegetarian?</b> Use tofu in place of prawns and soy sauce in place of fish sauce.</p><p><b>No tamarind?</b> Use 2 tablespoons of lime juice and 1 extra teaspoon of sugar.</p>
+      </div>
+
+      <dl class="rc__nutri">
+        <div><dt>Calories</dt><dd>560</dd></div>
+        <div><dt>Carbs</dt><dd>72 g</dd></div>
+        <div><dt>Protein</dt><dd>30 g</dd></div>
+        <div><dt>Fat</dt><dd>17 g</dd></div>
+      </dl>
+      <p class="rc__small">Nutrition is an estimate for one serving.</p>
+
+      <footer class="rc__foot">
+        <p><span class="kicker">Made it?</span> Tag <a href="#">@staranisekitchen</a> so I can see how it turned out.</p>
+        <a class="btn" href="#comments">Leave a rating</a>
+      </footer>
+    </section>
+
+    <div class="prose prose--after">
+      <ul class="tags" aria-label="Tags">
+        <li><a href="recipes.html">noodles</a></li>
+        <li><a href="recipes.html">thai</a></li>
+        <li><a href="recipes.html">noodles</a></li>
+        <li><a href="recipes.html">under 30 minutes</a></li>
+      </ul>
+
+      <section class="author">
+        <img src="https://images.unsplash.com/photo-1780375578701-80a4b979c323?auto=format&fit=crop&w=240&h=240&q=75" alt="" width="240" height="240" loading="lazy">
+        <div>
+          <p class="eyebrow">Written by</p>
+          <h2>Mia</h2>
+          <p>I cook real dinners in a small kitchen and write down what works. Every recipe here is tested at least three times before it goes up.</p>
+          <a class="link" href="about.html">More about me <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </div>
+  </article>
+
+  <!-- Related -->
+  <section class="container related" aria-labelledby="relTitle">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Keep cooking</p>
+        <h2 class="title" id="relTitle">You might also <em>like</em></h2>
+      </div>
+      <a class="link" href="recipes.html">All recipes <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="grid">
+      <article class="card" data-cat="breakfast" data-time="20">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1664992960082-0ea299a9c53e?auto=format&fit=crop&w=800&h=1000&q=75" alt="A dish of jollof rice with chicken skewers" width="800" height="1000" loading="lazy"><span class="card__time">20 min</span><span class="labels"><span>Ghana</span></span></a>
+  <p class="card__cat">Rice Dishes</p>
+  <h3><a href="recipe.html">Smoky Jollof Rice</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span> 4.9 <span class="muted">(141)</span></p>
+</article>
+<article class="card" data-cat="breakfast" data-time="15">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1705234384751-84081009588e?auto=format&fit=crop&w=800&h=1000&q=75" alt="Mango sticky rice on a banana leaf" width="800" height="1000" loading="lazy"><span class="card__time">15 min</span><span class="labels"><span>Thailand</span></span></a>
+  <p class="card__cat">Sweet Things</p>
+  <h3><a href="recipe.html">Mango Sticky Rice</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 4.8 out of 5">★★★★★</span> 4.8 <span class="muted">(83)</span></p>
+</article>
+<article class="card" data-cat="baking" data-time="25">
+  <a class="card__img" href="recipe.html"><img src="https://images.unsplash.com/photo-1617806501441-2a4a45c5316c?auto=format&fit=crop&w=800&h=1000&q=75" alt="A square of pistachio baklava on a white plate" width="800" height="1000" loading="lazy"><span class="card__time">25 min</span><span class="labels"><span>Türkiye</span></span></a>
+  <p class="card__cat">Sweet Things</p>
+  <h3><a href="recipe.html">Pistachio Baklava</a></h3>
+  <p class="card__meta"><span class="stars" aria-label="Rated 5.0 out of 5">★★★★★</span> 5.0 <span class="muted">(302)</span></p>
+</article>
+    </div>
+  </section>
+
+  <!-- Comments -->
+  <section class="comments" id="comments" aria-labelledby="comTitle">
+    <div class="comments__inner">
+      <h2 class="title" id="comTitle">128 comments and <em>ratings</em></h2>
+
+      <ol class="comments__list">
+        <li class="comment">
+          <div class="comment__who"><span class="avatar" aria-hidden="true">R</span><div><b>Rachel</b><small>3 days ago</small></div><span class="stars" aria-label="Rated 5 out of 5">★★★★★</span></div>
+          <p>Finally a pad thai that tastes like the takeaway. I mixed the sauce on Sunday, so on Tuesday dinner took fifteen minutes.</p>
+          <ol class="comment__replies">
+            <li class="comment">
+              <div class="comment__who"><span class="avatar avatar--author" aria-hidden="true">M</span><div><b>Mia</b><small>author · 2 days ago</small></div></div>
+              <p>Fifteen minutes on a Tuesday is the dream, Rachel. The jar of sauce does all the work.</p>
+            </li>
+          </ol>
+        </li>
+        <li class="comment">
+          <div class="comment__who"><span class="avatar" aria-hidden="true">J</span><div><b>Jonas</b><small>1 week ago</small></div><span class="stars" aria-label="Rated 5 out of 5">★★★★★</span></div>
+          <p>Made it with tofu and soy sauce for my vegetarian friend. She asked for the recipe before she finished her plate.</p>
+        </li>
+      </ol>
+
+      <form class="form comment-form" action="#" data-thanks="Thank you. Your comment is waiting to be approved.">
+        <h3>Leave a comment</h3>
+        <fieldset class="rate">
+          <legend class="eyebrow">Your rating</legend>
+          <div class="rate__stars">
+            <input type="radio" name="rating" id="r5" value="5"><label for="r5" title="5 stars">★</label>
+            <input type="radio" name="rating" id="r4" value="4"><label for="r4" title="4 stars">★</label>
+            <input type="radio" name="rating" id="r3" value="3"><label for="r3" title="3 stars">★</label>
+            <input type="radio" name="rating" id="r2" value="2"><label for="r2" title="2 stars">★</label>
+            <input type="radio" name="rating" id="r1" value="1"><label for="r1" title="1 star">★</label>
+          </div>
+        </fieldset>
+        <div class="form__row">
+          <p><label for="cName">Name</label><input id="cName" type="text" required></p>
+          <p><label for="cEmail">Email</label><input id="cEmail" type="email" required></p>
+        </div>
+        <p><label for="cText">Comment</label><textarea id="cText" rows="5" required></textarea></p>
+        <button class="btn" type="submit">Post comment</button>
+      </form>
+    </div>
+  </section>
+
+    <!-- Newsletter -->
+  <section class="news news--ink" id="newsletter" aria-labelledby="newsTitle">
+    <div class="container news__inner">
+      <p class="kicker">A postcard every Sunday</p>
+      <h2 class="title" id="newsTitle">One new country a week. <em>That's it.</em></h2>
+      <p>Join 12,000 home cooks. Every Sunday you get one tested recipe, the story behind it and the shopping list.</p>
+      <form class="news__form" action="#" data-thanks="You're in. Your first postcard arrives on Sunday.">
+        <label class="sr-only" for="email">Your email</label>
+        <input id="email" type="email" placeholder="your email" required>
+        <button class="btn" type="submit">Send me postcards</button>
+      </form>
+      <small>No spam. Unsubscribe any time.</small>
+    </div>
+  </section>
+
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__inner">
+    <div class="foot__brand">
+      <a class="foot__logo" href="/">Star Anise</a>
+      <p>Recipes from kitchens around the world, made easy for yours. Tested at home with supermarket shopping and a well-stocked spice drawer.</p>
+    </div>
+    <nav aria-label="Recipes">
+      <h2 class="eyebrow">Recipes</h2>
+      <ul><li><a href="recipes.html?cat=mains">Curries and Stews</a></li><li><a href="recipes.html?cat=lunch">Street Food</a></li><li><a href="recipes.html?cat=desserts">Sweet Things</a></li><li><a href="recipes.html?cat=drinks">Rice Dishes</a></li></ul>
+    </nav>
+    <nav aria-label="About">
+      <h2 class="eyebrow">About</h2>
+      <ul><li><a href="about.html">My story</a></li><li><a href="contact.html">Work with me</a></li><li><a href="contact.html">Contact</a></li><li><a href="shop.html">Shop</a></li></ul>
+    </nav>
+    <nav aria-label="Follow">
+      <h2 class="eyebrow">Follow</h2>
+      <ul><li><a href="#">Instagram</a></li><li><a href="#">Pinterest</a></li><li><a href="#">YouTube</a></li><li><a href="#newsletter">Newsletter</a></li></ul>
+    </nav>
+  </div>
+  <div class="container foot__base">
+    <p>© 2026 Star Anise. All rights reserved.</p>
+    <p><a href="#">Privacy</a> · <a href="#">Terms</a></p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
